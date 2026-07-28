@@ -1,0 +1,120 @@
+Asynchronous  vs  Synchronous   vs  Promise-based   deference    elaboretly:
+
+
+|| ধরন                         | Execution              | Wait করে?         | Callback লাগে?               | Modern কি?  |
+| --------------------------- | ---------------------- | ----------------- | ---------------------------- | ----------- |
+| **Synchronous**             | একে একে (line by line) | হ্যাঁ (ব্লক করে)  | না                           | না          |
+| **Asynchronous (Callback)** | ব্যাকগ্রাউন্ডে         | না (non-blocking) | হ্যাঁ                        | না (পুরাতন) |
+| **Promise-based**           | ব্যাকগ্রাউন্ডে         | না (non-blocking) | না (async/await ব্যবহার করে) | ✅ হ্যাঁ     |
+
+
+
+
+
+
+
+
+
+
+✅ Asynchronous Function এর ধরন (Types of Asynchronous Functions):
+ধরন	কীভাবে কাজ করে	কোড স্টাইল	ব্যবহার কোথায়
+1. Callback-based	কাজ শেষে callback ফাংশন কল করে	Traditional	পুরাতন Node.js APIs
+2. Promise-based	Promise return করে, .then()/.catch() দিয়ে handle হয়	আধুনিক	Browser ও modern Node.js
+3. async/await	Promise এর ওপর ভিত্তি করে, কিন্তু কোড দেখতে synchronous	Clean & modern	বড় প্রজেক্ট, readable কোড
+4. Event-based	Event emit করে async response দেয়	Complex async tasks	Streams, Sockets ইত্যাদি
+5. Observable-based (RxJS)	Reactive programming এর জন্য	Advanced	Angular বা data streams
+
+
+
+
+system programming  with nodejs: 
+
+System Programming with Node.js – টপিক লিস্ট (বাংলায়)
+🔹 1. File System (ফাইল সিস্টেম)
+fs module পরিচিতি
+
+ফাইল তৈরি, লেখা, পড়া (readFile, writeFile, appendFile)
+
+ফাইল মুছে ফেলা, রিনেম করা
+
+ডিরেক্টরি তৈরি/পড়ার অপারেশন (mkdir, readdir)
+
+Streams (read/write large files efficiently)
+
+File watching (fs.watch)
+
+🔹 2. Process Management (প্রসেস পরিচালনা)
+process module basics
+
+Command-line arguments (process.argv)
+
+Environment variables (process.env)
+
+Exit codes and signals (process.exit, SIGINT, SIGTERM)
+
+Uncaught exceptions/error handling
+
+🔹 3. Child Processes (শেল কমান্ড ও সাব-প্রসেস চালানো)
+child_process module পরিচিতি
+
+exec, execFile, spawn, fork এর ব্যবহার
+
+Shell command চালানো (e.g., ls, ping, df, ps)
+
+Parent ↔ Child communication (IPC)
+
+🔹 4. Operating System Interaction
+os module দিয়ে সিস্টেম ইনফো পড়া
+
+CPU, RAM, network interfaces
+
+System uptime, hostname, architecture
+
+Temp directories
+
+🔹 5. Network & TCP Programming
+net module দিয়ে TCP সার্ভার/ক্লায়েন্ট তৈরি
+
+Simple socket programming
+
+dns module দিয়ে DNS resolution
+
+ICMP ping বা network scanning (external module দিয়ে)
+
+🔹 6. CLI (Command Line Interface) Tool Development
+CLI Input/output: process.stdin, process.stdout
+
+readline module দিয়ে ইনপুট নেওয়া
+
+Argument parsing (yargs, commander)
+
+Logging, colorized output (chalk, ora)
+
+🔹 7. Worker Threads & Multi-threading
+worker_threads module পরিচিতি
+
+Main ↔ Worker communication
+
+CPU-heavy task গুলোকে thread এ পাঠানো
+
+🔹 8. Event-driven System Monitoring
+EventEmitter API
+
+File or system-level custom event trigger
+
+Log monitoring tool তৈরি
+
+🔹 9. System Automation Scripts
+Cron jobs / scheduler scripts (node-cron)
+
+File backup, cleanup tools
+
+Resource usage logging tool
+
+🔹 10. Native Addons / Low-level Bindings (Advanced)
+C/C++ দিয়ে Node Addon তৈরি
+
+node-gyp ব্যবহার করে native module build করা
+
+System-level API bindings
+
